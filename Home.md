@@ -6,3 +6,4 @@ Ce wiki est dédié au partage de documents (exercices, retours d'expérience et
 * [Groupe 4](https://github.com/simplonmars3/ateliers-mediation/wiki/Groupe-4)
 * [Groupe 5](https://github.com/simplonmars3/ateliers-mediation/wiki/Groupe-5)
 * [Groupe 6](https://github.com/simplonmars3/ateliers-mediation/wiki/Groupe-6)
+* [Liens utiles](https://github.com/simplonmars3/ateliers-mediation/wiki/Liens-utiles)

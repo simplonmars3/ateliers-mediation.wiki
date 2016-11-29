@@ -1,1 +1,0 @@
-Ce wiki est dédié au partage de documents (exercices, retours d'expérience et synthèses) des ateliers de médiation numérique de SIMPLonMARS (promo 3).

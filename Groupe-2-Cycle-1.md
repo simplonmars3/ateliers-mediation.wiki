@@ -11,5 +11,6 @@ En présentant nos parcours très différents, nous avons voulu leur faire compr
     * [La Reine des Neiges](https://studio.code.org/s/frozen/stage/1/puzzle/1)
     * [Flappy Bird](https://studio.code.org/flappy/1)
     * [Minecraft](https://studio.code.org/s/mc/stage/1/puzzle/1)
+
 **NB :** Nous étions très surpris par la rapidité de compréhension des tutoré-es. Avec une mention spéciale aux filles qui ont spontanément choisi La Reine des Neiges (le + compliqué) qu'elles ont presque toutes réussi avec brio !! 💪 
 * À la fin de la séance ils/elles étaient ravi-es et nous aussi ! 😄 😄 😄 

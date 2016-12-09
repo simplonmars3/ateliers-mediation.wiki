@@ -1,7 +1,7 @@
 ### :octocat: **Cycle 1 /Séance 1** :octocat: 
 
 - [x] Apres avoir participé en début d'atelier à un débat animé par les tuteurs d'ECM (thématique de l'environnement),
-nous nous sommes présentés aux tutorés. Ou plutôt tutorées, qui étaient au nombre de 4 (filles) sur les 11 tutorés initialement prévus. La diversité des nos parcours, âges et connaissances à intéressés les tutorées et à permis de les mettre à l'aise. (les tutorées se sont aussi présentées).
+nous nous sommes présentés aux tutorés. Ou plutôt tutorées, qui étaient au nombre de 4 (filles) sur les 11 tutorés initialement prévus. La diversité des nos parcours, âges et connaissances à intéressés les tutorées et à permis de les mettre à l'aise. (les tutorées se sont aussi présentées). 🎥 
 
 - [x] Ensuite, nous avons fait un question/ réponse en utilisant des termes clés faisant référence au "Web" (Réseau social, navigateur, GAFA, Programmation etc). La difficulté des termes choisis étaient variables afin de tester le niveau de connaissance, le tout sous forme d'un échange plus qu'une "interrogation scolaire classique". 🔍 🚦 
 

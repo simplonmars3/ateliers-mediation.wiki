@@ -12,3 +12,5 @@ nous nous sommes présentés aux tutorés. Ou plutôt tutorées, qui étaient au
 
 
 Dans l'ensemble les tutorées et les tuteurs ont appréciés la séance, en espérant que les tutorés soient plus nombreux par la suite. 👍 ❇️ 🎉 
+
+ps: Pour le cycle 2, Julien sera chef de projet

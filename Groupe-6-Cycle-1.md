@@ -9,4 +9,6 @@ nous nous sommes présentés aux tutorés. Ou plutôt tutorées, qui étaient au
 
 - [ ] Nous avions prévu d'aller un peu plus loin en utilisant des supports de type Thimble ou code.org, cela sera reporté à la séance 2. 📂 
 
+
+
 Dans l'ensemble les tutorées et les tuteurs ont appréciés la séance, en espérant que les tutorés soient plus nombreux par la suite. 👍 ❇️ 🎉 

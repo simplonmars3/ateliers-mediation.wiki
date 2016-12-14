@@ -13,10 +13,15 @@ Ils semblaient un peu perdu quand on leur a montré l'outil, mais ils ont vite c
 
 ##Résumé de la séance
 
-* 
-* 
-* 
+* Les tuteurs ont fait un résumé de la séance précédente puis leur séance sur le thème de la vie et l'intérêt de faire des études
+* Nous avons commencé notre séance en cherchant nos prénom/nom sur google pour voir ce qui ressort, on a réussi à trouver un article d'il y a quelques années sur Valentin (le tuteur) mais rien en cherchant le nom de Samuel ou Camille.
+On a donc pu rebondir dessus pour leur faire voir qu'on contrôle notre image sur internet, et qu'il faut faire attention à ce qu'on met sur internet.
+* Ils ont ensuite chercher leur propre prénom/nom (et ceux de leur proche pour certains). Globalement, ils n'ont rien ou presque rien trouvé à leur sujet sur internet.
+* Ensuite, nous avons commencé un projet de création de page web. Nous leur avons fourni une liste d'éléments à intégré à leur page web :
+    * HTML : Titre, paragraphe, image, lien
+    * CSS : Couleur de fond, couleur de texte, taille de texte, bordure
+Ils ont vite avancé dans le projet, du coup on a pu voir d'autres balises html (notamment le <br> et les différentes tailles de titre).
 
 #Jeudi 15 décembre
 
-##
+##Résumé de la séance

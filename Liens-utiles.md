@@ -1,1 +1,5 @@
 * [Scratch](https://scratch.mit.edu/)
+* [Studio Code - Star Wars](https://studio.code.org/s/starwarsblocks/stage/1/puzzle/1)
+* [Studio Code - La Reine des Neiges](https://studio.code.org/s/frozen/stage/1/puzzle/1)
+* [Studio Code - Flappy Bird](https://studio.code.org/flappy/1)
+* [Studio Code - Minecraft](https://studio.code.org/s/mc/stage/1/puzzle/1)

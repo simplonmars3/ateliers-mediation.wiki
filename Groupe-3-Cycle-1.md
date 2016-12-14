@@ -7,3 +7,13 @@
 * Exploration grâce au dev tool d'un site que les tutorés fréquentent régulièrement (Introduction au monde du développement web, explication de la création d'une page web)
 * Petit exercice "Keep Calm and Carry On" sur Mozilla Thimble.
 
+
+# Jeudi 8 Décembre
+
+## Résumé de la séance :
+
+* Récapitulatif avec les tutorés de la séance précédente
+* Modification d'une page de profil (modification textes, images, couleurs, ajout de sections)
+
+
+Photos disponibles dans le repository du groupe 3, dossier "Cycle 1" : https://github.com/eukavlin/amn-echangesphocheens

@@ -16,4 +16,4 @@
 * Modification d'une page de profil (modification textes, images, couleurs, ajout de sections)
 
 
-Photos disponibles dans le repository du groupe 3, dossier "Cycle 1" : https://github.com/eukavlin/amn-echangesphocheens
+Photos disponibles dans le repository du groupe 3, dossier ["Cycle 1"](https://github.com/eukavlin/amn-echangesphocheens/tree/master/Cycle%201)

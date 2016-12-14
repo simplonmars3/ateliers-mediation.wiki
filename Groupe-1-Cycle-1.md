@@ -1,4 +1,4 @@
-# COLLEGE GIONO# 
+# COLLEGE GIONO
 
 Jeudi 1er Décembre, nous n'avons pas eu accès à une salle informatique.
 

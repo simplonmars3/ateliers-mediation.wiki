@@ -15,7 +15,8 @@ En présentant nos parcours très différents, nous avons voulu leur faire compr
 **NB :** Nous étions très surpris par la rapidité de compréhension des tutoré-es. Avec une mention spéciale aux filles qui ont spontanément choisi La Reine des Neiges (le + compliqué) qu'elles ont presque toutes réussi avec brio !! 💪 
 * À la fin de la séance ils/elles étaient ravi-es et nous aussi ! 😄 😄 😄 
 
-[Photos de la première séance](https://github.com/alexandradra/ech-phoceens-prevert-1/tree/master/Photos/S%C3%A9ance%201%2001_12_16)
+:framed_picture: [Photos de la première séance](https://github.com/alexandradra/ech-phoceens-prevert-1/tree/master/Photos/S%C3%A9ance%201%2001_12_16)
+
 
 # Jeudi 8 Décembre
 
@@ -25,3 +26,6 @@ En présentant nos parcours très différents, nous avons voulu leur faire compr
 * Nous avons ensuite fait l'exercie [Keep Calm & Carry On](https://thimble.mozilla.org/fr/anonymous/83ebd7b5-d5c3-4bb9-96c7-d4b5fd1ddb13/72) de Thimble : gros succès !!! Tout le monde a modifié sa page, certain-es se la sont même envoyé car ils/elles étaient fièr-es d'eux/elles.
 * Avant de passer à l'exercice prévu (créer une page "réseau social" en se basant sur un modèle que nous avions créé) ... Petit moment d'amnésie... Nous avons oublié de les introduire au HTML/CSS.... En leur expliquant ce qu'étaient un titre, un paragraphe, une balise, etc. Il faut éviter d'oublier ça en fait :laughing:
 * Nous avons passé le reste de la séance à compléter la page réseau social que nous avions préparé. Ils avaient des ["contraintes"](https://thimble.mozilla.org/fr/anonymous/83ebd7b5-d5c3-4bb9-96c7-d4b5fd1ddb13/72) à respecter... Nous n'avons pas exactement suivi ce que nous avions prévu : des contraintes précises qui se terminent toutes les 15 min. Nous avons suivi les grandes lignes : modifier les images, les couleurs, le texte, chercher des infos. Certains se sont amusés, d'autres moins : certainement parce que nous avions zappé la partie explications.
+
+
+:framed_picture: [Photos de la deuxième séance]()

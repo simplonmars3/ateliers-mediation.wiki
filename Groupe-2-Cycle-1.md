@@ -15,6 +15,8 @@ En présentant nos parcours très différents, nous avons voulu leur faire compr
 **NB :** Nous étions très surpris par la rapidité de compréhension des tutoré-es. Avec une mention spéciale aux filles qui ont spontanément choisi La Reine des Neiges (le + compliqué) qu'elles ont presque toutes réussi avec brio !! 💪 
 * À la fin de la séance ils/elles étaient ravi-es et nous aussi ! 😄 😄 😄 
 
+[Photos de la première séance](https://github.com/alexandradra/ech-phoceens-prevert-1/tree/master/Photos/S%C3%A9ance%201%2001_12_16)
+
 # Jeudi 8 Décembre
 
 ## Résumé de la 2ème séance :

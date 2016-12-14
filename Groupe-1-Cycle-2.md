@@ -1,3 +1,0 @@
-# GIONO CYCLE 2
-
-Jeudi 8 Décembre, nous avions prévu des comptes pré-générés sur Thimble qur lesquels les élèves (et tuteurs) se sont connectés. Nous avions prévu de leur faire faire certains des exercices présents sur le site, mais il s'avère que les élèves se sont très vite pris au jeu de la modification de la page de base Thimble. Nous les avons donc aiguillé dans la création de leur première page, en leur laissant la liberté de présenter ce qu'ils souhaitaient.

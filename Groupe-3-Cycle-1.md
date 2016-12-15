@@ -22,4 +22,4 @@
 Séance annulée : élèves en sortie scolaire au Dôme. :neutral_face: :+1: 
 
 
-Photos disponibles dans le repository du groupe 3, dossier ["Cycle 1"](https://github.com/eukavlin/amn-echangesphocheens/tree/master/Cycle%201)
+

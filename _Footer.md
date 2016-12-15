@@ -1,1 +1,0 @@
-_Photos disponibles dans le repository du groupe 3, dossier ["Cycle 1"](https://github.com/eukavlin/amn-echangesphocheens/tree/master/Cycle%201)_

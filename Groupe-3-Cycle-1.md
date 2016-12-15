@@ -15,5 +15,11 @@
 * Récapitulatif avec les tutorés de la séance précédente
 * Modification d'une page de profil (modification textes, images, couleurs, ajout de sections)
 
+# Jeudi 8 Décembre
+
+## Résumé de la séance :
+
+Séance annulée : élèves en sortie scolaire au Dôme. :neutral_face: :+1: 
+
 
 Photos disponibles dans le repository du groupe 3, dossier ["Cycle 1"](https://github.com/eukavlin/amn-echangesphocheens/tree/master/Cycle%201)

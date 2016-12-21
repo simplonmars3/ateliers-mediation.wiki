@@ -1,9 +1,9 @@
-**Tuteurs : **
+<strong>Tuteurs :</strong>
 * [Jean-Jacques Barbier](https://github.com/jethro13)
 * [Okba Hamidi](https://github.com/acceleratorlastorder)
 * [Jonathan Schmidt](https://github.com/NeoFlake)
 
-**Cheffe de projet : **
+<strong>Cheffe de projet : </strong>
 * [Alexandra Dubost](https://github.com/alexandradra)
 
 # Jeudi 1er Décembre

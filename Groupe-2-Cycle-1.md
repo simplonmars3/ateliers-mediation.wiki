@@ -37,24 +37,24 @@ En présentant nos parcours très différents, nous avons voulu leur faire compr
 
 * Nous avons projeté tous les sites créés la semaine passée, et les tutorés ont élu leur site préféré :
 
-**Groupe Vacances de rêve :**
+**Groupe Vacances de rêve :**<br/>
 1. [Dubai](https://thimbleprojects.org/collegeprevert2/148968)<br/>
-2. [Dubai rose et jaune](https://thimbleprojects.org/collegeprevert14/148951/)
-3. [Hawaii, les vacances de rêve](https://thimbleprojects.org/collegeprevert15/148963/)
-4. [Rio] (https://thimbleprojects.org/collegeprevert16/154472/)
+2. [Dubai rose et jaune](https://thimbleprojects.org/collegeprevert14/148951/)<br/>
+3. [Hawaii, les vacances de rêve](https://thimbleprojects.org/collegeprevert15/148963/)<br/>
+4. [Rio] (https://thimbleprojects.org/collegeprevert16/154472/)<br/>
 
-**Groupe Plat préféré :**
-1. [Burger de la mort](https://thimbleprojects.org/collegeprevert4/154445)
-2. [Hamburgers & frites](https://thimbleprojects.org/collegeprevert5/154446)
-3. [Tajine marocain](https://thimbleprojects.org/collegeprevert6/148961)
-4. [Kebab SWAG](https://thimbleprojects.org/collegeprevert7/148967/)
-5. [KFC](https://thimbleprojects.org/collegeprevert10/154459/)
+**Groupe Plat préféré :**<br/>
+1. [Burger de la mort](https://thimbleprojects.org/collegeprevert4/154445)<br/>
+2. [Hamburgers & frites](https://thimbleprojects.org/collegeprevert5/154446)<br/>
+3. [Tajine marocain](https://thimbleprojects.org/collegeprevert6/148961)<br/>
+4. [Kebab SWAG](https://thimbleprojects.org/collegeprevert7/148967/)<br/>
+5. [KFC](https://thimbleprojects.org/collegeprevert10/154459/)<br/>
 
-**Groupe Célébrités :**
-1. [Jul](https://thimbleprojects.org/collegeprevert8/148925/)
-2. [Paul Pogba](https://thimbleprojects.org/collegeprevert9/148975/)
-3. [Karol Sevilla (Soy Luna)](https://thimbleprojects.org/collegeprevert11/148979/)
-4. [Cristiano Ronaldo](https://thimbleprojects.org/collegeprevert12/148976/)
+**Groupe Célébrités :**<br/>
+1. [Jul](https://thimbleprojects.org/collegeprevert8/148925/)<br/>
+2. [Paul Pogba](https://thimbleprojects.org/collegeprevert9/148975/)<br/>
+3. [Karol Sevilla (Soy Luna)](https://thimbleprojects.org/collegeprevert11/148979/)<br/>
+4. [Cristiano Ronaldo](https://thimbleprojects.org/collegeprevert12/148976/)<br/>
 
 * Nous avons ensuite un peu parlé orientation, et avons été assaillis de questions sur le sujet : l'aspect argent les a pas mal intéréssé :wink: .
 * Puis gros goûter de Noël ! :christmas_tree: 

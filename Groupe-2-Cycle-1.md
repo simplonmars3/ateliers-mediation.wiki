@@ -38,7 +38,7 @@ En présentant nos parcours très différents, nous avons voulu leur faire compr
 * Nous avons projeté tous les sites créés la semaine passée, et les tutorés ont élu leur site préféré :
 
 **Groupe Vacances de rêve :**
-1. [Dubai](https://thimbleprojects.org/collegeprevert2/148968)
+1. [Dubai](https://thimbleprojects.org/collegeprevert2/148968)<br/>
 2. [Dubai rose et jaune](https://thimbleprojects.org/collegeprevert14/148951/)
 3. [Hawaii, les vacances de rêve](https://thimbleprojects.org/collegeprevert15/148963/)
 4. [Rio] (https://thimbleprojects.org/collegeprevert16/154472/)

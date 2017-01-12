@@ -6,7 +6,7 @@
 * Exploration grâce au dev tool de YouTube (Introduction au monde du développement web, explication de la création d'une page web)
 * Petit exercice "Keep Calm and Carry On" sur Mozilla Thimble.
 
---> Les élèves semblaient beaucoup plus sceptiques que le groupe du cycle 1. Les élèves étaient très dissipés. Très peu de connaissances sur le web, donc pour garder l'attention des tutorés, on a rapidement basculé sur la pratique. En passant à l'exercice "Keep Calm and Carry On", les tutorés ont tout de suite été plus réceptifs et la séance s'est très bien passé.
+--> Les élèves semblaient beaucoup plus sceptiques que le groupe du cycle 1. Au début de la séance, ils étaient très dissipés. Très peu de connaissances sur le web, donc pour garder l'attention des tutorés, on a rapidement basculé sur la pratique. En passant à l'exercice "Keep Calm and Carry On", les tutorés ont tout de suite été plus réceptifs et la séance s'est très bien passé.
 
 
 

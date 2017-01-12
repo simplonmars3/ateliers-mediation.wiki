@@ -27,9 +27,9 @@ Les élèves ont évalués la séance à 10/10 à la majorité.
 
 
 
-Jeudi 15 Décembre 2016
+# Jeudi 15 Décembre 2016
 
-Résumé de la séance :
+## Résumé de la séance :
 
 * Récapitulatif avec les tutorés de la séance précédente.
 * Nous avons continués la pratique sur thimble pendant une demie heure cette fois en autonomie pour les mettre un peu plus à l'aise avec ces nouveaux langages, et les instructions totalement en anglais.

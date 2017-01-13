@@ -30,5 +30,5 @@ Puis on leur a parlé rapidement des classes pour sélectionner plusieurs élém
 Pour finir (15min avant la fin), on les a laché sur un des jeux fait pour le projet XY (A SIMPLe Trip to MARS)   
 
 A noter:   
-- deux des tutorés (les plus débrouillards/les plus éloignés de la bande de [filles/pipelettes]) on également expérimenté avec la pseudo-classe :hover, les balises <a> et les transitions
+- deux des tutorés (les plus débrouillards/les plus éloignés de la bande de [filles/pipelettes]) on également expérimenté avec la pseudo-classe :hover, les balises a et les transitions
 - la bande de [filles/pipelettes] semblait plus intéressée par leurs téléphones que par le tutorat (même le jeu en fin de séance)

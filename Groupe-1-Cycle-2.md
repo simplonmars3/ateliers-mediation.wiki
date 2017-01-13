@@ -19,7 +19,7 @@ On leur a montré un aperçu des prchaines séances (Thimble)
 
 Puis, pour finir, les tuteurs leur ont demandé ce qu'ils ont fait pendant leur stage d'1 semaine
 
-## Jeudi 5 Janvier
+## Jeudi 12 Janvier
 
 Nous avons demandé (et obtenu) l'accès à la salle de techno (où les proxys de l'école ne bloquent pas Thimble)
 Nous les avons fait créer des comptes avec leurs adresses persos puis on les a lancé sur le premier exemple du site (Keep Calm and Carry On).

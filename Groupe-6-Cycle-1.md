@@ -30,3 +30,22 @@ exercices de logique basés sur des enchaînements de directives et de boucles p
 
 
 Dans l'ensemble les tutorées et les tuteurs ont apprécié la séance, le fait que les élèves ne soient jamais les même rend difficile le suivi. 👍 ❇️ 🎉 
+
+
+### :octocat: **Cycle 1 /Séance 4** :octocat: 
+
+- [x] Séance commune de 2h en collaboration avec les tuteurs ECM. En première partie nous avons diffusé un documentaire de 35 min sur les dangers du partage des informations personnelles sur internet et les réseaux sociaux. S'en est suivi un court échange avec les tutorés pour répondre à leurs questions et en savoir plus sur leurs pratiques en ligne (Twitter, Facebook, Snapchat etc..). 🔑 🔒 
+
+- [x] On a ensuite enchaîné avec de courtes séquences vidéos extraites du film "Snowden" d'Oliver Stone afin de prendre des cas plus concrets et récents. Les élèves ont été assez choqués de savoir que leurs données n’étaient pas si privées que cela, qui plus est à large échelle (gouvernement etc..).  👂 🙈 📹 💻  
+
+- [x] Pour rebondir sur ces séquences vidéos nous avons utilisé un PowerPoint de la CNIL sur les bonnes pratiques à adopter (mots de passe, email, réglages de confidentialité, rechercher son nom sur google etc..).  Démonstration en direct du risque d'interception des données via Facebook. 💰 📧  
+
+- [x] Enfin nous avons terminé sur un quiz/ test sur le thème de la séance. Les tutorés et Tuteurs ECM étaient tous très satisfaits de la séance et du cycle et c'est réciproque. 👏 ✨ 
+
+- [ ] C'était donc la dernière séance et le rideau sur l'écran est tombé 🎦 🎬 
+
+
+Ps: Je passe le relais à Julien en tant que chef de groupe, les tutorés ont reçu un questionnaire afin qu'ils puissent donner leur avis sur nos séances. Leur retour nous permettra de nous adapter pour le Cycle 2.
+
+
+

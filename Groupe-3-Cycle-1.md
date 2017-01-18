@@ -15,11 +15,11 @@
 * Récapitulatif avec les tutorés de la séance précédente
 * Modification d'une page de profil (modification textes, images, couleurs, ajout de sections)
 
-# Jeudi 8 Décembre
+# Jeudi 15 Décembre
 
 ## Résumé de la séance :
 
-Séance annulée : élèves en sortie scolaire au Dôme. :neutral_face: :+1: 
+Séance annulée : élèves en sortie scolaire au Dôme. 
 
 
 

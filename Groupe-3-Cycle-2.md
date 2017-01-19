@@ -12,10 +12,11 @@
 
 # Jeudi 12 Janvier
 
-## Résumé de la séance :
+## Résumé de la séance 
 
+*Modification d'une page de profil ressemblant a un réseau social (modification textes, images, couleurs, ajout de sections)
 
-
+Les élèves ont joué le jeu, mais étaient moins intéréssé que le groupe du cycle 1. Certains sont tout de même allé relativement loin dans la modification de la page et ils ont eu l'air d'avoir passé une agréable scéance.
 # Jeudi 19 Janvier
 
 ## Résumé de la séance :

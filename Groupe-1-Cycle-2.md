@@ -30,5 +30,18 @@ Puis on leur a parlé rapidement des classes pour sélectionner plusieurs élém
 Pour finir (15min avant la fin), on les a laché sur un des jeux fait pour le projet XY (A SIMPLe Trip to MARS)   
 
 A noter:   
-- deux des tutorés (les plus débrouillards/les plus éloignés de la bande de [filles/pipelettes]) on également expérimenté avec la pseudo-classe :hover, les balises a et les transitions
+- deux des tutorés (les plus débrouillards/les plus éloignés de la bande de [filles/pipelettes]) ont également expérimenté avec la pseudo-classe :hover, les balises a et les transitions
 - la bande de [filles/pipelettes] semblait plus intéressée par leurs téléphones que par le tutorat (même le jeu en fin de séance)
+
+## Jeudi 20 Janvier
+
+Pour cette séance, nous avons à nouveau eu accès à la salle de techno et leurs ordinateurs.   
+Nous avons commencé par leur demander un récapitulatif de ce qu'ils ont vu/retenu des précédantes séances.   
+Nous avons fait un résumé rapide de la structure d'un code HTML et d'un code CSS (les balises, les sélecteurs, etc...)   
+Nous avons fait un petit point (avec eux) sur les noms de certaines touches du clavier (parenthèse, accolade, crochet, chevron, etc...)   
+Les tutorés ont ensuite été invités à aller sur le site code.org (apprendre le code sous forme de jeu) MAIS nous avons eu la surprise d'apprendre que leur prof de maths l'avait déjà fait en début d'année (iennui total de leur part)   
+Nous avons donc rapidement mis un terme à cette activité et leur avons présenté (au tableau) la définition d'un algorithme (une suite d'instructions précises) avec un petit example (dessiner un smiley avec un nombre minimal d'actions possibles) en faisant un parallèle avec la cuisine (une suite d'instructions plus ou moins précises)   
+Nous leur avons fait un petit example de décomposition d'un truc (un jeu de pierre-feuille-ciseaux) d'un point de vue algorithmique (décomposer les actions élémentaires)   
+Nous les avons ensuite lancés (de nouveau) sur Thumble avant de changer rapidement de d'activité (au vu de leur enthousiasme). Nous sommes donc partis sur Leek Wars (codage d'une IA de combat en arène)   
+En voyant la galère de l'inscription (pas compliquée mais fastidieuse) et l'heure tardive, les tutorés ont commencé à décrocher. Certains ont fait quelques combats en arène avant d'arrếter eux aussi.
+Ayant des questions à nous poser concernant notre formation, notre expérience, nos attentes ou autre, nous avons décidés de passer la fin de séance à discuter avec eux, répondre à leurs questions et les renseigner.

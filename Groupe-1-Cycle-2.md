@@ -19,6 +19,7 @@ On leur a montré un aperçu des prchaines séances (Thimble)
 
 Puis, pour finir, les tuteurs leur ont demandé ce qu'ils ont fait pendant leur stage d'1 semaine
 
+
 ## Jeudi 12 Janvier
 
 Nous avons demandé (et obtenu) l'accès à la salle de techno (où les proxys de l'école ne bloquent pas Thimble)
@@ -33,6 +34,7 @@ A noter:
 - deux des tutorés (les plus débrouillards/les plus éloignés de la bande de [filles/pipelettes]) ont également expérimenté avec la pseudo-classe :hover, les balises a et les transitions
 - la bande de [filles/pipelettes] semblait plus intéressée par leurs téléphones que par le tutorat (même le jeu en fin de séance)
 
+
 ## Jeudi 20 Janvier
 
 Pour cette séance, nous avons à nouveau eu accès à la salle de techno et leurs ordinateurs.   
@@ -45,3 +47,10 @@ Nous leur avons fait un petit example de décomposition d'un truc (un jeu de pie
 Nous les avons ensuite lancés (de nouveau) sur Thumble avant de changer rapidement de d'activité (au vu de leur enthousiasme). Nous sommes donc partis sur Leek Wars (codage d'une IA de combat en arène)   
 En voyant la galère de l'inscription (pas compliquée mais fastidieuse) et l'heure tardive, les tutorés ont commencé à décrocher. Certains ont fait quelques combats en arène avant d'arrếter eux aussi.
 Ayant des questions à nous poser concernant notre formation, notre expérience, nos attentes ou autre, nous avons décidés de passer la fin de séance à discuter avec eux, répondre à leurs questions et les renseigner.
+
+
+## Jeudi 5 Janvier
+
+Séance un peu spéciale, nous avons fait un gouter.
+Nous avons discuté avec eux, répondu à leurs questions, demandé ce qu'ils ont aimé ou pas, etc...
+Puis les tuteurs fixes ont lancés un jeu (une sorte de qiuzz).

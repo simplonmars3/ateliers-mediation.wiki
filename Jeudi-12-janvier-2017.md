@@ -1,0 +1,3 @@
+L'activité de la séance était de "jouer" avec le Developper tool de Chrome. Les élèves avaient pour consigne de choisir une page qu'ils apprécient et la modifier. Certains d'entre eux ont choisi un site de e-commerce et d; autres moins inspirés ont modifier la page Google.
+
+La séance s'est bien déroulée mais dans le dernier quart d'heure, les élèves étaient moins intéressés par l'activité. Sinon dans l'ensemble ils ont bien aimés l'idée de pouvoir "hacker" un site.

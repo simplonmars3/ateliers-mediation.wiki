@@ -14,3 +14,7 @@ Les élèves ont évalués la séance à 8/10 à la majorité.
 L'activité de la séance était de "jouer" avec le Developper tool de Chrome. Les élèves avaient pour consigne de choisir une page qu'ils apprécient et la modifier. Certains d'entre eux ont choisi un site de e-commerce et d; autres moins inspirés ont modifier la page Google.
 
 La séance s'est bien déroulée mais dans le dernier quart d'heure, les élèves étaient moins intéressés par l'activité. Sinon dans l'ensemble ils ont bien aimés l'idée de pouvoir "hacker" un site.
+
+# Jeudi 19 Janvier 2017
+
+Dernière séance pour notre groupe, nous les avons mis sur codecademy.com pendant 30min environ puis nous avons mis en place un mini débat (autour d'un goûter) qui avait pour but de les sensibiliser sur leur e-réputation (notamment car beaucoup d'entre eux sont présents sur les réseaux sociaux). Ils ont tous participé au moins une fois durant la séance. 

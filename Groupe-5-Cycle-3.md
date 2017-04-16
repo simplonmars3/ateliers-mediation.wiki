@@ -11,7 +11,7 @@ Pour commencer, notre formateur Guillaume DENIS a fait une présentation des dif
 
 Nous sommes ensuite passés sur l'estrade à tour de rôle, et après une brève présentation de notre parcours nous avons montré des projets créés dans le cadre du cursus.
 
-Est ensuite intervenu Bruno qui a fait un PowerPoint sur les objets connectés, et quelle place ils prennent dans notre quotidien. 
+Est ensuite intervenu Bruno d'UrbanProd qui a fait un PowerPoint sur les objets connectés, et quelle place ils prennent dans notre quotidien. 
 
 # Répartition des tâches
 

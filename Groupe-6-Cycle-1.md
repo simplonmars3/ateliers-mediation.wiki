@@ -48,4 +48,11 @@ Dans l'ensemble les tutorées et les tuteurs ont apprécié la séance, le fait 
 Ps: Je passe le relais à Julien en tant que chef de groupe, les tutorés ont reçu un questionnaire afin qu'ils puissent donner leur avis sur nos séances. Leur retour nous permettra de nous adapter pour le Cycle 2.
 
 
+![Echanges Phoceens mediation numerique Simplonmars centrale marseille](https://goo.gl/photos/LJFey8NsYocvnuun7)
+![Echanges Phoceens mediation numerique Simplonmars centrale marseille](https://goo.gl/photos/1HGbTEfNA8pMQRTg8)
+![Echanges Phoceens mediation numerique Simplonmars centrale marseille](https://goo.gl/photos/6nysA2FfA8uYZWqH8)
+![Echanges Phoceens mediation numerique Simplonmars centrale marseille](https://goo.gl/photos/ZtGgzE7pGRamnMcj9)
+![Echanges Phoceens mediation numerique Simplonmars centrale marseille(https://goo.gl/photos/QPr3iRitFpnAuDvK6)
+![Echanges Phoceens mediation numerique Simplonmars centrale marseille](https://goo.gl/photos/7zJWe5dbAQXFUMnN9)
+
 

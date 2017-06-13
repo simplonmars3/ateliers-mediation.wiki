@@ -52,7 +52,7 @@ Ps: Je passe le relais à Julien en tant que chef de groupe, les tutorés ont re
 ![Echanges Phoceens mediation numerique Simplonmars centrale marseille](https://goo.gl/photos/1HGbTEfNA8pMQRTg8)
 ![Echanges Phoceens mediation numerique Simplonmars centrale marseille](https://goo.gl/photos/6nysA2FfA8uYZWqH8)
 ![Echanges Phoceens mediation numerique Simplonmars centrale marseille](https://goo.gl/photos/ZtGgzE7pGRamnMcj9)
-![Echanges Phoceens mediation numerique Simplonmars centrale marseille(https://goo.gl/photos/QPr3iRitFpnAuDvK6)
+![Echanges Phoceens mediation numerique Simplonmars centrale marseille](https://goo.gl/photos/QPr3iRitFpnAuDvK6)
 ![Echanges Phoceens mediation numerique Simplonmars centrale marseille](https://goo.gl/photos/7zJWe5dbAQXFUMnN9)
 
 
